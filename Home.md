@@ -1,5 +1,5 @@
-#Modifications of OpenPnP
-#2 Pump Systems
+# Modifications of OpenPnP
+# 2 Pump Systems
 
 Current OpenPnP implements a one Pump System. Meaning, PUMP_ON_COMMAND and PUMP_OFF_COMMAND can only be placed on default and not on a specific Nozzle.  So regardless of what nozzle is picking up a component, both pumps must be turned on.
 
